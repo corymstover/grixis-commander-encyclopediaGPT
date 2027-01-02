@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2027-01-01T16:47:44.214008+00:00",
-  "overlay_generated_at_utc": "2027-01-01T16:47:43.917095+00:00",
-  "bulk_updated_at": "2027-01-01T10:06:28.065+00:00",
+  "generated_at_utc": "2027-01-02T15:28:55.396924+00:00",
+  "overlay_generated_at_utc": "2027-01-02T15:28:55.140016+00:00",
+  "bulk_updated_at": "2027-01-02T10:06:33.618+00:00",
   "decklist_file_count": 214,
   "distinct_names_requested": 1816,
   "records_written": 1816,
@@ -19,7 +19,7 @@
   "malformed_decklist_lines": [],
   "ambiguous_overlay_entries_rechecked_live": [],
   "unresolved": [],
-  "cache_sha256": "6c0cbf6ba6634a18cdbd16fab4bfa9cd432e1f13e7a1e14e0043b44b60bde3db",
+  "cache_sha256": "c8c5c6ef5c74fac4183ba5ad4389ffcb09e3acc95a609317182ec504a907c1d4",
   "overall_result": "PASS",
   "design_note": "Preferred verification cache for chat/container runs. Direct Scryfall access from chat is not required when this cache is fresh and complete."
 }
